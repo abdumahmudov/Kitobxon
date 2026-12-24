@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="KITOBXON — sevimli kitoblaringizni toping va buyurtma bering.">
+  <title>KITOBXON — Har bir kitob yangi bir olam</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="#" class="logo">📖 KITOB<span>XON.</span></a>
+
+  <nav>
+    <a href="#">Bosh sahifa</a>
+    <a href="#books">Kitoblar</a>
+    <a href="#about">Biz haqimizda</a>
+    <a href="#contact">Aloqa</a>
+  </nav>
+
+  <button class="cart-button" id="open-cart">
+    🛒 Savatcha
+    <span id="cart-count">0</span>
+  </button>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">KITOBXON DUNYOSIGA XUSH KELIBSIZ</p>
+
+      <h1>Har bir kitob —<br>yangi bir olam.</h1>
+
+      <p class="hero-text">
+        Bilim, ilhom va yangi kashfiyotlar sari
+        yo‘lni biz bilan boshlang.
+      </p>
+
+      <a href="#books" class="main-button">
+        Kitoblarni ko‘rish →
+      </a>
+    </div>
+
+    <div class="hero-image">
+      <div class="hero-book">KITOB<br><span>— eng yaxshi do‘st —</span></div>
+    </div>
+  </section>
+
+  <section class="categories">
+    <a href="#books">📚 Badiiy adabiyot</a>
+    <a href="#books">🎓 Ilmiy adabiyot</a>
+    <a href="#books">📜 Tarixiy asarlar</a>
+    <a href="#books">⭐ Rivojlanish</a>
+  </section>
+
+  <section class="books-section" id="books">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">BIZNING TANLOV</p>
+        <h2>Ommabop kitoblar</h2>
+      </div>
+
+      <input
+        type="search"
+        id="search"
+        placeholder="Kitob qidirish..."
+      >
+    </div>
+
+    <div class="books-grid" id="books-grid"></div>
+  </section>
+
+  <section class="about" id="about">
+    <div>
+      <p class="eyebrow">KITOBXON HAQIDA</p>
+      <h2>Mutolaa — eng yaxshi sarmoya.</h2>
+      <p>
+        KITOBXON — kitobsevarlar uchun sifatli va
+        qiziqarli adabiyotlarni bir joyga jamlagan
+        kitob do‘koni.
+      </p>
+    </div>
+
+    <div class="about-features">
+      <div>✦<br><span>Sifatli kitoblar</span></div>
+      <div>🚚<br><span>O‘zbekiston bo‘ylab yetkazish</span></div>
+      <div>♡<br><span>Ishonchli xizmat</span></div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <h2>KITOBXON.</h2>
+  <p>Har bir kitob — yangi bir olam.</p>
+
+  <a href="https://t.me/Abdumahmudov_70" target="_blank">
+    Telegram orqali bog‘lanish
+  </a>
+
+  <p class="copyright">
+    © 2026 KITOBXON. Barcha huquqlar himoyalangan.
+  </p>
+</footer>
+
+<div class="cart-overlay" id="cart-overlay"></div>
+
+<aside class="cart-panel" id="cart-panel">
+  <div class="cart-heading">
+    <h2>Savatchangiz</h2>
+    <button id="close-cart" aria-label="Savatchani yopish">✕</button>
+  </div>
+
+  <div id="cart-items"></div>
+
+  <div class="cart-bottom">
+    <h3>Jami: <span id="cart-total">0</span> so‘m</h3>
+    <button class="order-button" id="order-button">
+      Buyurtma berish →
+    </button>
+  </div>
+</aside>
+
+<div id="toast-container"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
